@@ -104,14 +104,12 @@ SITE_URL=https://edhotel.vercel.app
 
 ## 👨‍💻 Author
 
-**Abdellah Edaoudi**
-- LinkedIn: [abdellah-edaoudi](https://www.linkedin.com/in/abdellah-edaoudi-0bbba02a5/)
+**Black eagle**
 - Portfolio: [ed-portfolioo.vercel.app](https://ed-portfolioo.vercel.app)
-- Instagram: [@edaoudi_abdellah](https://www.instagram.com/edaoudi_abdellah/)
 
 ## 📄 License
 
-© 2024 EdHotel. All rights reserved.
+© 2025 EdHotel. All rights reserved.
 
 ## 🤝 Contributing
 
@@ -119,10 +117,8 @@ Contributions, issues, and feature requests are welcome!
 
 ## 📞 Contact
 
-- **Email**: abdellahedaoudi80@gmail.com
-- **Phone**: +212607071966
-- **Location**: Laayoune, Morocco
+- **Email**: be3830072@gmail.com
 
 ---
 
-Made with ❤️ by Abdellah Edaoudi
+Made with ❤️ by Black Eagle
